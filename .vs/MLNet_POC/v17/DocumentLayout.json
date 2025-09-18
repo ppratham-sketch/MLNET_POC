@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MLNet_KeywordMatching\\MLNet_POC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|c:\\mlnet_keywordmatching\\mlnet_poc\\mlnet_poc\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|solutionrelative:mlnet_poc\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|C:\\MLNet_KeywordMatching\\MLNet_POC\\mlnet_poc\\llm_final\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|solutionrelative:mlnet_poc\\llm_final\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|C:\\MLNet_KeywordMatching\\MLNet_POC\\mlnet_poc\\http\\keywordmatchclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|solutionrelative:mlnet_poc\\http\\keywordmatchclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|C:\\MLNet_KeywordMatching\\MLNet_POC\\mlnet_poc\\llm_final\\openapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|solutionrelative:mlnet_poc\\llm_final\\openapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|C:\\MLNet_KeywordMatching\\MLNet_POC\\mlnet_poc\\app_data\\tokenizer.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|solutionrelative:mlnet_poc\\app_data\\tokenizer.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|C:\\MLNet_KeywordMatching\\MLNet_POC\\mlnet_poc\\ml2\\sentenceembedder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|solutionrelative:mlnet_poc\\ml2\\sentenceembedder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|C:\\MLNet_KeywordMatching\\MLNet_POC\\mlnet_poc\\ml2\\mlkeywordmatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|solutionrelative:mlnet_poc\\ml2\\mlkeywordmatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|C:\\MLNet_KeywordMatching\\MLNet_POC\\mlnet_poc\\mlvector\\keywordmatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|solutionrelative:mlnet_poc\\mlvector\\keywordmatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|C:\\MLNet_KeywordMatching\\MLNet_POC\\mlnet_poc\\mlvector\\semanticmatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|solutionrelative:mlnet_poc\\mlvector\\semanticmatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|C:\\MLNet_KeywordMatching\\MLNet_POC\\mlnet_poc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|solutionrelative:mlnet_poc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|C:\\MLNet_KeywordMatching\\MLNet_POC\\mlnet_poc\\app_data\\vocab.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A6BF1F6B-D9B0-4B7D-BEB2-6FF8F9D93581}|MLNet_POC\\MLNet_POC.csproj|solutionrelative:mlnet_poc\\app_data\\vocab.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OpenApiService.cs",
+              "DocumentMoniker": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\LLM_Final\\OpenApiService.cs",
+              "RelativeDocumentMoniker": "MLNet_POC\\LLM_Final\\OpenApiService.cs",
+              "ToolTip": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\LLM_Final\\OpenApiService.cs",
+              "RelativeToolTip": "MLNet_POC\\LLM_Final\\OpenApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:40:44.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Model.cs",
+              "DocumentMoniker": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\LLM_Final\\Model.cs",
+              "RelativeDocumentMoniker": "MLNet_POC\\LLM_Final\\Model.cs",
+              "ToolTip": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\LLM_Final\\Model.cs",
+              "RelativeToolTip": "MLNet_POC\\LLM_Final\\Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:40:07.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KeywordMatchClient.cs",
+              "DocumentMoniker": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\Http\\KeywordMatchClient.cs",
+              "RelativeDocumentMoniker": "MLNet_POC\\Http\\KeywordMatchClient.cs",
+              "ToolTip": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\Http\\KeywordMatchClient.cs",
+              "RelativeToolTip": "MLNet_POC\\Http\\KeywordMatchClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:50:05.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "tokenizer.json",
+              "DocumentMoniker": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\App_Data\\tokenizer.json",
+              "RelativeDocumentMoniker": "MLNet_POC\\App_Data\\tokenizer.json",
+              "ToolTip": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\App_Data\\tokenizer.json",
+              "RelativeToolTip": "MLNet_POC\\App_Data\\tokenizer.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-15T05:02:32.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "vocab.txt",
+              "DocumentMoniker": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\App_Data\\vocab.txt",
+              "RelativeDocumentMoniker": "MLNet_POC\\App_Data\\vocab.txt",
+              "ToolTip": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\App_Data\\vocab.txt",
+              "RelativeToolTip": "MLNet_POC\\App_Data\\vocab.txt",
+              "ViewState": "AgIAABpyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-12T14:13:22.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SentenceEmbedder.cs",
+              "DocumentMoniker": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\ML2\\SentenceEmbedder.cs",
+              "RelativeDocumentMoniker": "MLNet_POC\\ML2\\SentenceEmbedder.cs",
+              "ToolTip": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\ML2\\SentenceEmbedder.cs",
+              "RelativeToolTip": "MLNet_POC\\ML2\\SentenceEmbedder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T12:19:00.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MLKeywordMatcher.cs",
+              "DocumentMoniker": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\ML2\\MLKeywordMatcher.cs",
+              "RelativeDocumentMoniker": "MLNet_POC\\ML2\\MLKeywordMatcher.cs",
+              "ToolTip": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\ML2\\MLKeywordMatcher.cs",
+              "RelativeToolTip": "MLNet_POC\\ML2\\MLKeywordMatcher.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAAAD8BAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T11:10:36.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KeyWordMatcher.cs",
+              "DocumentMoniker": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\MLVector\\KeyWordMatcher.cs",
+              "RelativeDocumentMoniker": "MLNet_POC\\MLVector\\KeyWordMatcher.cs",
+              "ToolTip": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\MLVector\\KeyWordMatcher.cs",
+              "RelativeToolTip": "MLNet_POC\\MLVector\\KeyWordMatcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T10:02:59.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SemanticMatcher.cs",
+              "DocumentMoniker": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\MLVector\\SemanticMatcher.cs",
+              "RelativeDocumentMoniker": "MLNet_POC\\MLVector\\SemanticMatcher.cs",
+              "ToolTip": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\MLVector\\SemanticMatcher.cs",
+              "RelativeToolTip": "MLNet_POC\\MLVector\\SemanticMatcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T10:00:12.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValuesController.cs",
+              "DocumentMoniker": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\Controllers\\ValuesController.cs",
+              "RelativeDocumentMoniker": "MLNet_POC\\Controllers\\ValuesController.cs",
+              "ToolTip": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\Controllers\\ValuesController.cs",
+              "RelativeToolTip": "MLNet_POC\\Controllers\\ValuesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T09:03:56.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MLNet_POC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\MLNet_KeywordMatching\\MLNet_POC\\MLNet_POC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MLNet_POC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T09:03:01.898Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
